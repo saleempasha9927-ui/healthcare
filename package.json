@@ -1,0 +1,24 @@
+{
+  "name": "mindcare-ai",
+  "version": "1.0.0",
+  "description": "MindCare AI — AI-Powered Mental Wellness Screening & Analytics Platform",
+  "private": true,
+  "scripts": {
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:start": "npm --prefix backend run start",
+    "ml:start": "powershell -ExecutionPolicy Bypass -Command \"& ml-service\\venv\\Scripts\\python.exe ml-service\\app.py\""
+  },
+  "keywords": [
+    "mindcare",
+    "mental-health",
+    "machine-learning",
+    "react",
+    "threejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "Mohd Suhail",
+  "license": "ISC"
+}
